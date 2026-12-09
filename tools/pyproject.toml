@@ -8,8 +8,8 @@ dependencies = []
 [dependency-groups]
 dev = [
     "diff-cover>=11.0.1",
-    "semgrep>=1.183.0",
-    "zizmor>=1.32.0",
+    "semgrep>=1.188.0",
+    "zizmor>=1.33.1",
 ]
 
 [tool.uv]
