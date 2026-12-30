@@ -19,7 +19,7 @@ x-dev: &dev
 
 services:
   firestore:
-    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:592.0.0-emulators@sha256:c3b114528245d315af73d92d95d8e2fed9747ce29003ad46232f22b4542da036
+    image: gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.2-emulators@sha256:a3c59aaecf004bc3f1d17fa32e2603480b443357886350aed6a7089ee9a6f836
     command: gcloud emulators firestore start --host-port=0.0.0.0:8080
     healthcheck:
       test: ["CMD", "curl", "--fail", "--silent", "http://localhost:8080/"]
